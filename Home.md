@@ -1,1 +1,2 @@
-Welcome to the sp-rick-alana wiki!
+Welcome to Alana and Ricks Wiki! 
+
